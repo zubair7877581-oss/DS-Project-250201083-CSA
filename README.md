@@ -5,7 +5,7 @@
 **Instructor:** Hashim Ayub  
 **Student Name:** Muhammad Zubair  
 **Student Reg. No.:** 250201083  
-**Section:** CSA  
+**Section:** CS-06-A  
 **Language:** C++17 (from-scratch implementations, zero STL containers in core data structures)
 
 ## Problem Statement
