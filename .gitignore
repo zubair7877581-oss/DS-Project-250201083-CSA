@@ -1,0 +1,45 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.dll
+*.so
+*.dylib
+build/
+bin/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+*.suo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Large generated raw datasets (>50 MB)
+data/raw/
+data/*.bin
+data/*.dat
+*.tmp
+
+# Keep benchmark results, scripts, and sample inputs tracked
+!benchmarks/*.csv
+!benchmarks/*.png
+!data/sample_*.csv
