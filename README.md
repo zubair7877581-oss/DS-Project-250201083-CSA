@@ -58,7 +58,8 @@ DS-Project-250201083-CSA/
 │   ├── skip_list_index.h       # DS 3: Probabilistic multi-level linked list
 │   ├── dataset_io.h            # Auxiliary CSV loader
 │   ├── benchmark.h             # Timing, memory tracking, parity check & CSV export
-│   └── main.cpp                # Interactive CLI menu + --auto benchmark runner
+│   ├── main.cpp                # Interactive CLI menu + --auto benchmark runner
+│   └── gui_main.cpp            # Native Win32 desktop GUI with live bar chart
 ├── data/                       # Deterministic 100k order CSVs (4 patterns), 20k ops, sample
 ├── data_scripts/
 │   ├── generate_data.cpp       # Synthetic LOB dataset generator (seed = 42)
@@ -86,7 +87,11 @@ g++ -std=c++17 -O2 src/main.cpp -o lob_benchmark
 # 4. Run full automated benchmark suite -> exports benchmarks/*.csv
 ./lob_benchmark --auto
 
-# 5. (Optional) Regenerate SVG plots from CSV logs (Windows PowerShell)
+# 5. (Windows Desktop GUI) Build & launch interactive GUI with live bar chart
+g++ -std=c++17 -O2 src/gui_main.cpp -o lob_gui.exe -mwindows -lcomctl32 -lgdi32
+./lob_gui.exe
+
+# 6. (Optional) Regenerate SVG plots from CSV logs (Windows PowerShell)
 powershell -ExecutionPolicy Bypass -File data_scripts\generate_plots.ps1
 ```
 
